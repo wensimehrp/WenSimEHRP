@@ -1,5 +1,7 @@
 I'm interested in simulation games, management games, Project Mirai, and Project Diva.
 
+[![wakatime](https://wakatime.com/badge/user/3ccfe070-205f-4eef-826d-419a0ac19311.svg)](https://wakatime.com/@3ccfe070-205f-4eef-826d-419a0ac19311)
+
 ### Languages
 
 (In alphabetical order)
